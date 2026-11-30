@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="uz"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=DM+Mono:ital,wght@0,300;0,400;0,500;1,400&amp;family=Manrope:wght@300;400;500;600;700;800&amp;family=Oswald:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"glow-brand":"rgba(33, 211, 107, 0.2)","on-primary-fixed-variant":"#005224","secondary-fixed":"#87f9b0","error-container":"#93000a","primary-fixed-dim":"#3ae278","error":"#ffb4ab","outline-variant":"#3c4a3d","surface-bright":"#333b37","surface-variant":"#2f3632","line-subtle":"rgba(175, 255, 204, 0.15)","surface-container-low":"#161d1a","inverse-primary":"#006d32","on-surface-variant":"#bbcbba","on-tertiary-container":"#404b45","on-tertiary-fixed":"#141e18","secondary-fixed-dim":"#6adc96","text-primary":"#f4f7f4","secondary":"#6adc96","background":"#0e1511","surface-dim":"#0e1511","tertiary-fixed-dim":"#bec9c1","on-background":"#dde4de","panel-elevated":"#101e16","on-error-container":"#ffdad6","on-error":"#690005","surface-tint":"#3ae278","on-primary-container":"#005526","glow-ambient":"rgba(50, 255, 130, 0.025)","inverse-on-surface":"#2b322e","surface-container-highest":"#2f3632","surface-container-lowest":"#09100c","primary-container":"#21d36b","on-tertiary-fixed-variant":"#3e4943","tertiary-container":"#afbbb3","surface":"#0e1511","on-surface":"#dde4de","on-secondary-fixed":"#00210f","on-secondary-fixed-variant":"#00522c","surface-container-high":"#242c28","tertiary-fixed":"#dae5dd","on-primary":"#003917","surface-container":"#1a211e","text-muted":"#9aa99e","on-primary-fixed":"#00210b","outline":"#859585","on-secondary":"#00391d","primary-fixed":"#64ff93","line-bright":"#21d36b8a","primary":"#4df084","on-tertiary":"#28332d","secondary-container":"#2ba464","tertiary":"#cbd7ce","inverse-surface":"#dde4de","on-secondary-container":"#003118","text-inverse":"#031008"},borderRadius:{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},spacing:{"gutter-desktop":"1.5rem","margin-desktop":"4rem","space-xl":"2.5rem","margin":"1rem","gutter":"1rem","space-md":"1rem","space-xs":"0.25rem","space-sm":"0.5rem","space-lg":"1.5rem","margin-tablet":"2rem"},fontFamily:{"display-hero-mobile":["Oswald"],"body-sm":["Manrope"],"body-md":["Manrope"],"headline-xl-mobile":["Oswald"],"display-hero":["Oswald"],"headline-sm":["Oswald"],"headline-xl":["Oswald"],"label-mono-eyebrow":["DM Mono"],"label-mono-stat":["DM Mono"],"body-lg":["Manrope"],"headline-lg":["Oswald"],"interactive-cta":["Manrope"]},fontSize:{"display-hero-mobile":["48px",{lineHeight:"1.0",letterSpacing:"-0.5px",fontWeight:"700"}],"body-sm":["11px",{lineHeight:"1.6",letterSpacing:"0px",fontWeight:"400"}],"body-md":["13px",{lineHeight:"1.8",letterSpacing:"0px",fontWeight:"400"}],"headline-xl-mobile":["40px",{lineHeight:"1.08",letterSpacing:"0px",fontWeight:"600"}],"display-hero":["88px",{lineHeight:"0.98",letterSpacing:"-1px",fontWeight:"700"}],"headline-sm":["24px",{lineHeight:"1.2",letterSpacing:"0.5px",fontWeight:"600"}],"headline-xl":["62px",{lineHeight:"1.04",letterSpacing:"0px",fontWeight:"600"}],"label-mono-eyebrow":["10px",{lineHeight:"1.0",letterSpacing:"2.4px",fontWeight:"500"}],"label-mono-stat":["12px",{lineHeight:"1.2",letterSpacing:"1.2px",fontWeight:"500"}],"body-lg":["15px",{lineHeight:"1.8",letterSpacing:"0px",fontWeight:"400"}],"headline-lg":["36px",{lineHeight:"1.1",letterSpacing:"0.5px",fontWeight:"600"}],"interactive-cta":["11px",{lineHeight:"1.0",letterSpacing:"1.2px",fontWeight:"800"}]}}}};</script></head><body class="bg-background text-on-background selection:bg-primary-container selection:text-text-inverse font-body-md text-body-md"><header class="fixed top-0 left-0 right-0 z-50 bg-surface/85 backdrop-blur-md shadow-[0_1px_8px_rgba(0,0,0,0.4)]"><div class="h-20 w-full px-margin md:px-margin-desktop flex items-center justify-between"><div class="flex items-center gap-space-md"><img alt="Pride Detailing Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-embedded-images/8301777416972239403"/><div class="flex flex-col"><span class="font-headline-sm text-headline-sm uppercase tracking-wider text-text-primary">PRIDE DETAILING</span><span class="font-label-mono-eyebrow text-label-mono-eyebrow text-primary uppercase">RRH • Precision Center</span></div></div><nav class="hidden xl:flex items-center gap-space-lg" data-active-classes="text-primary font-bold"><a class="text-on-surface-variant hover:text-text-primary transition-colors font-body-md text-body-md tracking-wide uppercase" data-path="bosh-sahifa" href="#">Bosh Sahifa</a><a aria-current="page" class="transition-colors tracking-wide uppercase text-primary font-bold" data-path="xizmatlar" href="#">Xizmatlar</a><a class="text-on-surface-variant hover:text-text-primary transition-colors font-body-md text-body-md tracking-wide uppercase" data-path="narxlar-va-paketlar" href="#">Narxlar &amp; Paketlar</a><a class="text-on-surface-variant hover:text-text-primary transition-colors font-body-md text-body-md tracking-wide uppercase" data-path="galereya" href="#">Natijalar</a><a class="text-on-surface-variant hover:text-text-primary transition-colors font-body-md text-body-md tracking-wide uppercase" data-path="biz-haqimizda" href="#">Biz Haqimizda</a><a class="text-on-surface-variant hover:text-text-primary transition-colors font-body-md text-body-md tracking-wide uppercase" data-path="aloqa" href="#">Aloqa</a></nav><div class="flex items-center gap-space-md"><div class="hidden sm:flex items-center p-space-xs bg-surface-container rounded-full"><button class="px-space-sm py-space-xs rounded-full font-label-mono-stat text-label-mono-stat bg-primary text-text-inverse font-bold" type="button">UZ</button><button class="px-space-sm py-space-xs rounded-full font-label-mono-stat text-label-mono-stat text-on-surface-variant hover:text-text-primary transition-colors" type="button">RU</button><button class="px-space-sm py-space-xs rounded-full font-label-mono-stat text-label-mono-stat text-on-surface-variant hover:text-text-primary transition-colors" type="button">EN</button></div><a class="hidden lg:flex items-center gap-space-xs px-space-md py-space-sm bg-primary-container text-text-inverse font-interactive-cta text-interactive-cta tracking-wider uppercase transition-all duration-300 hover:bg-primary-fixed hover:-translate-y-0.5 hover:shadow-[0_0_20px_rgba(33,211,107,0.35)]" href="tel:+998900458833"><span class="material-symbols-outlined text-[16px]">call</span><span>+998 90 045 88 33</span></a><div class="flex items-center gap-space-xs"><a aria-label="Telegram" class="w-8 h-8 flex items-center justify-center bg-surface-container text-on-surface-variant hover:text-primary hover:bg-surface-container-high transition-colors" href="https://t.me" rel="noopener" target="_blank"><span class="material-symbols-outlined text-[18px]">send</span></a><a aria-label="Instagram" class="w-8 h-8 flex items-center justify-center bg-surface-container text-on-surface-variant hover:text-primary hover:bg-surface-container-high transition-colors" href="https://instagram.com" rel="noopener" target="_blank"><span class="material-symbols-outlined text-[18px]">photo_camera</span></a></div><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-20 bg-background"><div class="flex flex-col w-full text-on-background">
+<!-- Top Ambient Glow & Section Header -->
+<section class="relative w-full px-margin md:px-margin-desktop pt-12 pb-16 overflow-hidden">
+<div class="absolute top-0 right-1/4 w-96 h-96 rounded-full bg-primary/10 blur-[130px] pointer-events-none -z-10"></div>
+<div class="absolute top-1/3 left-10 w-72 h-72 rounded-full bg-primary-container/5 blur-[100px] pointer-events-none -z-10"></div>
+<div class="flex flex-col gap-space-md max-w-5xl">
+<div class="flex items-center gap-space-sm">
+<span class="w-8 h-[2px] bg-primary"></span>
+<span class="font-label-mono-eyebrow text-label-mono-eyebrow text-primary uppercase tracking-[0.25em]">PRECISION CATALOGUE // 01-06</span>
+<span class="px-space-xs py-0.5 bg-surface-container font-label-mono-stat text-label-mono-stat text-text-muted">REV. 2024.11</span>
+</div>
+<h1 class="font-headline-xl text-headline-xl uppercase text-text-primary tracking-tight">
+        PROFESSIONAL <span class="text-primary">DETAILING</span> XIZMATLARI
+      </h1>
+<p class="font-body-lg text-body-lg text-text-muted max-w-3xl">
+        Avtomobilingiz tashqi ko‘rinishi va saloni uchun jahon standartidagi premium parvarish. Eng so‘nggi RUPES, Koch-Chemie va Comfort Mat muhandislik texnologiyalari bilan mutlaq mukammallik.
+      </p>
+<!-- Category Filter Matrix -->
+<div class="pt-space-md flex flex-wrap items-center gap-space-xs" id="categoryFilterGroup">
+<button class="filter-btn active-filter px-space-md py-space-sm bg-primary text-text-inverse font-interactive-cta text-interactive-cta uppercase tracking-wider transition-all duration-300 shadow-[0_0_20px_rgba(33,211,107,0.35)]" data-filter="all" type="button">
+          Barchasi (06)
+        </button>
+<button class="filter-btn px-space-md py-space-sm bg-surface-container hover:bg-surface-container-high text-on-surface-variant hover:text-text-primary font-interactive-cta text-interactive-cta uppercase tracking-wider transition-all duration-300" data-filter="exterior" type="button">
+          Kuzov Parvarishi [Eksteryer]
+        </button>
+<button class="filter-btn px-space-md py-space-sm bg-surface-container hover:bg-surface-container-high text-on-surface-variant hover:text-text-primary font-interactive-cta text-interactive-cta uppercase tracking-wider transition-all duration-300" data-filter="interior" type="button">
+          Salon Tozalash [Interyer]
+        </button>
+<button class="filter-btn px-space-md py-space-sm bg-surface-container hover:bg-surface-container-high text-on-surface-variant hover:text-text-primary font-interactive-cta text-interactive-cta uppercase tracking-wider transition-all duration-300" data-filter="ppf" type="button">
+          Himoya Plyonkalari [PPF &amp; Tint]
+        </button>
+<button class="filter-btn px-space-md py-space-sm bg-surface-container hover:bg-surface-container-high text-on-surface-variant hover:text-text-primary font-interactive-cta text-interactive-cta uppercase tracking-wider transition-all duration-300" data-filter="insulation" type="button">
+          Ovoz Izolyatsiyasi
+        </button>
+</div>
+</div>
+</section>
+<!-- Live Lab Stats Strip -->
+<section class="w-full bg-surface-container-lowest px-margin md:px-margin-desktop py-space-md">
+<div class="grid grid-cols-2 md:grid-cols-4 gap-space-md">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-primary text-[28px]">verified</span>
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm text-text-primary leading-none">10 YIL</span>
+<span class="font-label-mono-stat text-label-mono-stat text-text-muted uppercase">PPF Rasmiy Kafolat</span>
+</div>
+</div>
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-primary text-[28px]">speed</span>
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm text-text-primary leading-none">95%</span>
+<span class="font-label-mono-stat text-label-mono-stat text-text-muted uppercase">Mikrogologramma Yo'qotish</span>
+</div>
+</div>
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-primary text-[28px]">graphic_eq</span>
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm text-text-primary leading-none">-70%</span>
+<span class="font-label-mono-stat text-label-mono-stat text-text-muted uppercase">Salondagi Shovqin Darajasi</span>
+</div>
+</div>
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-primary text-[28px]">shield</span>
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm text-text-primary leading-none">10H</span>
+<span class="font-label-mono-stat text-label-mono-stat text-text-muted uppercase">Grafen Qattiqlik Indeksi</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Detailed Services Grid -->
+<section class="w-full px-margin md:px-margin-desktop py-20">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-space-lg" id="servicesGrid">
+<!-- Service 01: Chuqur Restavratsion Polirovka -->
+<article class="service-card group bg-surface-container flex flex-col justify-between transition-all duration-500 hover:-translate-y-1 hover:shadow-[0_12px_40px_rgba(0,0,0,0.6)]" data-category="exterior">
+<div class="relative w-full h-72 overflow-hidden bg-surface-container-high">
+<img class="w-full h-full object-cover transition-transform duration-700 brightness-[0.70] group-hover:scale-105 group-hover:brightness-95" data-alt="Macro close-up of automotive paint correction detailing with dual-action orbital polisher gliding over high-gloss obsidian black supercar bodywork with vivid LED inspection light reflections and emerald ambient workshop tones" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDQRaHaWNWyn0-n7DUr3hDSU_afWpo2aQADBW4Wnd_TAVJ39msUpOKiOrwhGOQ_PTAkO5tiDsud0HKhChFWrgqE378baWWMzmktHfInNubZ9n81Lg_KSQXTqdSPPRhuYDsEaAxVpocCJllAZ95xvfBS3vZ_pFP8g6VdBsc97WS_sdkienaLVxAGy7ihqLaJcv3SedvEhBk6N9qRnd4DW8pqdOf6gROcbr_cB4oIFeo"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container via-surface-container/20 to-transparent"></div>
+<div class="absolute top-4 left-4 flex items-center gap-2">
+<span class="px-space-sm py-1 bg-surface-container-lowest/90 backdrop-blur-md font-label-mono-eyebrow text-label-mono-eyebrow text-primary">01 / EXTERIOR</span>
+<span class="px-space-sm py-1 bg-primary/20 backdrop-blur-md font-label-mono-stat text-label-mono-stat text-primary font-bold">RUPES BIGFOOT TECH</span>
+</div>
+<div class="absolute bottom-4 right-4 bg-surface-container-lowest/90 px-space-sm py-1 font-label-mono-stat text-label-mono-stat text-text-primary">
+            LAK RESTAVRATSIYASI: 95%
+          </div>
+</div>
+<div class="p-space-lg flex flex-col flex-1 justify-between gap-space-md">
+<div class="flex flex-col gap-space-sm">
+<div class="w-12 h-0.5 bg-primary"></div>
+<h2 class="font-headline-lg text-headline-lg uppercase text-text-primary leading-tight">
+              Chuqur Restavratsion Polirovka
+            </h2>
+<p class="font-body-md text-body-md text-text-muted">
+              3 bosqichli mikrogologrammalarni ketkazish jarayoni. Zavod bo‘yoq va lak qatlamiga zarar bermagan holda chizilganlarni 95% gacha yo‘qotish, chuqur optik tiniqlik va ko‘zgu aksini ta'minlash.
+            </p>
+<!-- Technical Specification Pills -->
+<div class="grid grid-cols-2 gap-space-xs pt-space-xs font-label-mono-stat text-label-mono-stat text-on-surface-variant">
+<div class="bg-surface-container-low p-space-xs flex items-center gap-1">
+<span class="text-primary">▸</span> RUPES iBrid &amp; BigFoot tizimi
+              </div>
+<div class="bg-surface-container-low p-space-xs flex items-center gap-1">
+<span class="text-primary">▸</span> Koch-Chemie abraziv pastalari
+              </div>
+<div class="bg-surface-container-low p-space-xs flex items-center gap-1">
+<span class="text-primary">▸</span> Qalinlik mikrometr nazorati
+              </div>
+<div class="bg-surface-container-low p-space-xs flex items-center gap-1">
+<span class="text-primary">▸</span> 0% gologramma kafolati
+              </div>
+</div>
+</div>
+<div class="pt-space-md flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-space-sm">
+<div class="flex flex-col">
+<span class="font-label-mono-eyebrow text-label-mono-eyebrow text-text-muted uppercase">BAJARILISH MUDDATI</span>
+<span class="font-headline-sm text-headline-sm text-primary">24 - 36 SOAT</span>
+</div>
+<button class="px-space-md py-space-sm bg-primary-container text-text-inverse font-interactive-cta text-interactive-cta tracking-wider uppercase transition-all duration-300 hover:bg-primary-fixed hover:-translate-y-0.5 hover:shadow-[0_0_20px_rgba(33,211,107,0.35)] flex items-center justify-center gap-space-xs" onclick="openBookingModal('Chuqur Restavratsion Polirovka')" type="button">
+<span>Ushbu xizmatga yozilish</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Service 02: Keramika va Grafen Qoplamasi -->
+<article class="service-card group bg-surface-container flex flex-col justify-between transition-all duration-500 hover:-translate-y-1 hover:shadow-[0_12px_40px_rgba(0,0,0,0.6)]" data-category="exterior">
+<div class="relative w-full h-72 overflow-hidden bg-surface-container-high">
+<img class="w-full h-full object-cover transition-transform duration-700 brightness-[0.70] group-hover:scale-105 group-hover:brightness-95" data-alt="Dramatic high angle photo of hydrophobic ceramic liquid droplet beading on a carbon black automotive hood with extreme neon green specular highlights and flawless reflection in dark moody detailing bay" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAz3j5bHconhxNk3eblZoeGsfAy_A32oANZYpiLkQPfVfX-qtOYRFxLvzsZYXWjqThnBF1w37wrrGaS2XpiMDzD-Sbo6ZjaA84uhvsHNOinNhVA11g3tcFUWcNvuEmOURq8PhgDFAkXzR9asfkOxd_9Y33QjWywWacSmYUql4yL7f-Igz_DxOMfPZur8nIb1lYV5eZOddDCsUP7vSOALuv-cB35A82Q65YwDeSf__k"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container via-surface-container/20 to-transparent"></div>
+<div class="absolute top-4 left-4 flex items-center gap-2">
+<span class="px-space-sm py-1 bg-surface-container-lowest/90 backdrop-blur-md font-label-mono-eyebrow text-label-mono-eyebrow text-primary">02 / PROTECTION</span>
+<span class="px-space-sm py-1 bg-primary/20 backdrop-blur-md font-label-mono-stat text-label-mono-stat text-primary font-bold">9H &amp; 10H GRAPHENE</span>
+</div>
+<div class="absolute bottom-4 right-4 bg-surface-container-lowest/90 px-space-sm py-1 font-label-mono-stat text-label-mono-stat text-text-primary">
+            GIDROFOB BURCHAGI: 118°
+          </div>
+</div>
+<div class="p-space-lg flex flex-col flex-1 justify-between gap-space-md">
+<div class="flex flex-col gap-space-sm">
+<div class="w-12 h-0.5 bg-primary"></div>
+<h2 class="font-headline-lg text-headline-lg uppercase text-text-primary leading-tight">
+              Keramika va Grafen Qoplamasi
+            </h2>
+<p class="font-body-md text-body-md text-text-muted">
+              9H va 10H qattiqlikdagi eng yangi nano-grafen birikmalari. Avtomobil yuzasida o‘ta mustahkam himoya qatlami hosil qilib, ultrabinafsha nurlari, yo‘l tuzlari, reagentlar va kimyoviy qush axlatidan 2-3 yil ishonchli himoya qiladi.
+            </p>
+<!-- Technical Specification Pills -->
+<div class="grid grid-cols-2 gap-space-xs pt-space-xs font-label-mono-stat text-label-mono-stat text-on-surface-variant">
+<div class="bg-surface-container-low p-space-xs flex items-center gap-1">
+<span class="text-primary">▸</span> 10H Graphene Pro formulasi
+              </div>
+<div class="bg-surface-container-low p-space-xs flex items-center gap-1">
+<span class="text-primary">▸</span> 2-3 yillik xizmat mudsati
+              </div>
+<div class="bg-surface-container-low p-space-xs flex items-center gap-1">
+<span class="text-primary">▸</span> IQ quritish pechlarida qotirish
+              </div>
+<div class="bg-surface-container-low p-space-xs flex items-center gap-1">
+<span class="text-primary">▸</span> Suv va chang qaytarish (Super-slick)
+              </div>
+</div>
+</div>
+<div class="pt-space-md flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-space-sm">
+<div class="flex flex-col">
+<span class="font-label-mono-eyebrow text-label-mono-eyebrow text-text-muted uppercase">KAFOLAT MUDDATI</span>
+<span class="font-headline-sm text-headline-sm text-primary">3 YIL REGLAMENT</span>
+</div>
+<button class="px-space-md py-space-sm bg-primary-container text-text-inverse font-interactive-cta text-interactive-cta tracking-wider uppercase transition-all duration-300 hover:bg-primary-fixed hover:-translate-y-0.5 hover:shadow-[0_0_20px_rgba(33,211,107,0.35)] flex items-center justify-center gap-space-xs" onclick="openBookingModal('Keramika va Grafen Qoplamasi')" type="button">
+<span>Ushbu xizmatga yozilish</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Service 03: Detailing Salon Ximchistkasi -->
+<article class="service-card group bg-surface-container flex flex-col justify-between transition-all duration-500 hover:-translate-y-1 hover:shadow-[0_12px_40px_rgba(0,0,0,0.6)]" data-category="interior">
+<div class="relative w-full h-72 overflow-hidden bg-surface-container-high">
+<img class="w-full h-full object-cover transition-transform duration-700 brightness-[0.70] group-hover:scale-105 group-hover:brightness-95" data-alt="Intricate luxury car interior leather seat detailing with tornador nozzle steam extraction process clean perforated nappa leather pristine alcantara accents dark stealth mood light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAiAtYfexgJzpntp25Z6Ct3H1lDX6dxR7kSHwaG0ZbTs89FCNtVKphQEiTAUOWw7me2xFbj4vuF-VEHvh3kMe4XX9X9XI9MGv3yqMlXxt8xvbFh4sooy1Nesp34kpNy4O-JQJOUUQX9rA2PsdSRQbkz94DwlSWHsfr-GW2CEBbH3-C0MyO0fwVDgczIq2-Ccn75nlJ37rqO1msGgOwYD_njz1vkuSE4pa80xxUV5EA"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container via-surface-container/20 to-transparent"></div>
+<div class="absolute top-4 left-4 flex items-center gap-2">
+<span class="px-space-sm py-1 bg-surface-container-lowest/90 backdrop-blur-md font-label-mono-eyebrow text-label-mono-eyebrow text-primary">03 / INTERIOR</span>
+<span class="px-space-sm py-1 bg-primary/20 backdrop-blur-md font-label-mono-stat text-label-mono-stat text-primary font-bold">OZON AIR PURIFICATION</span>
+</div>
+<div class="absolute bottom-4 right-4 bg-surface-container-lowest/90 px-space-sm py-1 font-label-mono-stat text-label-mono-stat text-text-primary">
+            BIO-DEZINFEKSIYA: 99.9%
+          </div>
+</div>
+<div class="p-space-lg flex flex-col flex-1 justify-between gap-space-md">
+<div class="flex flex-col gap-space-sm">
+<div class="w-12 h-0.5 bg-primary"></div>
+<h2 class="font-headline-lg text-headline-lg uppercase text-text-primary leading-tight">
+              Detailing Salon Ximchistkasi
+            </h2>
+<p class="font-body-md text-body-md text-text-muted">
+              Tornador siklonik apparati va steril quruq bug‘ yordamida to‘liq chuqur tozalash. Nappa va premium teri qoplamalariga maxsus oziqlantiruvchi krem-balzamlar surtiladi hamda tibbiy ozon generatori bilan noxush hidlar ildizi bilan yo‘qotiladi.
+            </p>
+<!-- Technical Specification Pills -->
+<div class="grid grid-cols-2 gap-space-xs pt-space-xs font-label-mono-stat text-label-mono-stat text-on-surface-variant">
+<div class="bg-surface-container-low p-space-xs flex items-center gap-1">
+<span class="text-primary">▸</span> Tornador Black Cyclone tozalash
+              </div>
+<div class="bg-surface-container-low p-space-xs flex items-center gap-1">
+<span class="text-primary">▸</span> LeTech teri restavratsiyasi
+              </div>
+<div class="bg-surface-container-low p-space-xs flex items-center gap-1">
+<span class="text-primary">▸</span> 160°C quruq bug' bilan sterilizatsiya
+              </div>
+<div class="bg-surface-container-low p-space-xs flex items-center gap-1">
+<span class="text-primary">▸</span> Ozonli hid yo'qotish (O3)
+              </div>
+</div>
+</div>
+<div class="pt-space-md flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-space-sm">
+<div class="flex flex-col">
+<span class="font-label-mono-eyebrow text-label-mono-eyebrow text-text-muted uppercase">STANDART CYCLE</span>
+<span class="font-headline-sm text-headline-sm text-primary">12 - 18 SOAT</span>
+</div>
+<button class="px-space-md py-space-sm bg-primary-container text-text-inverse font-interactive-cta text-interactive-cta tracking-wider uppercase transition-all duration-300 hover:bg-primary-fixed hover:-translate-y-0.5 hover:shadow-[0_0_20px_rgba(33,211,107,0.35)] flex items-center justify-center gap-space-xs" onclick="openBookingModal('Detailing Salon Ximchistkasi')" type="button">
+<span>Ushbu xizmatga yozilish</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Service 04: Premium Shumoizolyatsiya -->
+<article class="service-card group bg-surface-container flex flex-col justify-between transition-all duration-500 hover:-translate-y-1 hover:shadow-[0_12px_40px_rgba(0,0,0,0.6)]" data-category="insulation">
+<div class="relative w-full h-72 overflow-hidden bg-surface-container-high">
+<img class="w-full h-full object-cover transition-transform duration-700 brightness-[0.70] group-hover:scale-105 group-hover:brightness-95" data-alt="Multi-layered premium automotive sound proofing installation process inside vehicle floor and door panel with Comfort Mat vibration damping sheets geometric embossed foil and green accent detailing workshop" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD4r2FhWrrfbsDKs6hx2eM2_0s-zZZGuxd6hrIYigKymSm2gQyXqgtnzQbWyUDMjMi5_Bx-A3ynhrxQxQcuUXISjIlTQOlkwLOOAic92OGfrSEL8NjIINENvf6roqR0lmH6HKpK-D6r7nNDs_0rgh1dOSW7El7AEu6AbRoB45cyr_4Q5jZlZdRftCJu8wzIBwkbHei5l8sb8DNn9srxf3pIuAaRQgiZGniGruo82PM"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container via-surface-container/20 to-transparent"></div>
+<div class="absolute top-4 left-4 flex items-center gap-2">
+<span class="px-space-sm py-1 bg-surface-container-lowest/90 backdrop-blur-md font-label-mono-eyebrow text-label-mono-eyebrow text-primary">04 / ACOUSTICS</span>
+<span class="px-space-sm py-1 bg-primary/20 backdrop-blur-md font-label-mono-stat text-label-mono-stat text-primary font-bold">COMFORT MAT CERTIFIED</span>
+</div>
+<div class="absolute bottom-4 right-4 bg-surface-container-lowest/90 px-space-sm py-1 font-label-mono-stat text-label-mono-stat text-text-primary">
+            SHOVQIN KAMAYISHI: 70%
+          </div>
+</div>
+<div class="p-space-lg flex flex-col flex-1 justify-between gap-space-md">
+<div class="flex flex-col gap-space-sm">
+<div class="w-12 h-0.5 bg-primary"></div>
+<h2 class="font-headline-lg text-headline-lg uppercase text-text-primary leading-tight">
+              Premium Shumoizolyatsiya
+            </h2>
+<p class="font-body-md text-body-md text-text-muted">
+              Comfort Mat brendining flagman materiallari bilan kompleks akustik ishlov berish. 3 qatlamli tebranish, akustik va issiqlik izolatsiyasi tufayli salon ichidagi shovqin va g'alvir tebranishlar 70% gacha keskin pasaytiriladi.
+            </p>
+<!-- Technical Specification Pills -->
+<div class="grid grid-cols-2 gap-space-xs pt-space-xs font-label-mono-stat text-label-mono-stat text-on-surface-variant">
+<div class="bg-surface-container-low p-space-xs flex items-center gap-1">
+<span class="text-primary">▸</span> Comfort Mat Viper &amp; Titan qatlam
+              </div>
+<div class="bg-surface-container-low p-space-xs flex items-center gap-1">
+<span class="text-primary">▸</span> Eshik, pol, tom, arka va bagaj
+              </div>
+<div class="bg-surface-container-low p-space-xs flex items-center gap-1">
+<span class="text-primary">▸</span> Termo-akustik sendvich texnologiya
+              </div>
+<div class="bg-surface-container-low p-space-xs flex items-center gap-1">
+<span class="text-primary">▸</span> Og'irlikni minimal oshirish balansi
+              </div>
+</div>
+</div>
+<div class="pt-space-md flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-space-sm">
+<div class="flex flex-col">
+<span class="font-label-mono-eyebrow text-label-mono-eyebrow text-text-muted uppercase">QATLAM SIFATI</span>
+<span class="font-headline-sm text-headline-sm text-primary">3-BOSQICHLI SENVICH</span>
+</div>
+<button class="px-space-md py-space-sm bg-primary-container text-text-inverse font-interactive-cta text-interactive-cta tracking-wider uppercase transition-all duration-300 hover:bg-primary-fixed hover:-translate-y-0.5 hover:shadow-[0_0_20px_rgba(33,211,107,0.35)] flex items-center justify-center gap-space-xs" onclick="openBookingModal('Premium Shumoizolyatsiya')" type="button">
+<span>Ushbu xizmatga yozilish</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Service 05: Atermal va Maxfiy Tonirovka -->
+<article class="service-card group bg-surface-container flex flex-col justify-between transition-all duration-500 hover:-translate-y-1 hover:shadow-[0_12px_40px_rgba(0,0,0,0.6)]" data-category="ppf">
+<div class="relative w-full h-72 overflow-hidden bg-surface-container-high">
+<img class="w-full h-full object-cover transition-transform duration-700 brightness-[0.70] group-hover:scale-105 group-hover:brightness-95" data-alt="Precision window tint film installation on a high-performance sports sedan with thermal heat blocking film tinted deep charcoal aesthetic green reflection in state of the art clean bay" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAZGOAz5FWh72uzr8x3J8KFH1hTrpOiSagRPQizYHycQnmLhbACCewHP095uEdSoGeqKUTlTHx6l5X9uFvbeYdp1A248vjRsclLUqdGco6n3H5nhX8YnAjoFvFiFpq1mh92eVM3_pKpOMlGKgBJCSdncinWvlxU4JmVYM7Gqr3J5-dHeK5P8-lOMc4gH41EBa95hoJG1Rr5MGowYwBLcWMp8hjBDYTcO61JhagiiuA"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container via-surface-container/20 to-transparent"></div>
+<div class="absolute top-4 left-4 flex items-center gap-2">
+<span class="px-space-sm py-1 bg-surface-container-lowest/90 backdrop-blur-md font-label-mono-eyebrow text-label-mono-eyebrow text-primary">05 / SOLAR FILM</span>
+<span class="px-space-sm py-1 bg-primary/20 backdrop-blur-md font-label-mono-stat text-label-mono-stat text-primary font-bold">USA LLUMAR &amp; SUNTEK</span>
+</div>
+<div class="absolute bottom-4 right-4 bg-surface-container-lowest/90 px-space-sm py-1 font-label-mono-stat text-label-mono-stat text-text-primary">
+            UV BLOKLASH: 99.9%
+          </div>
+</div>
+<div class="p-space-lg flex flex-col flex-1 justify-between gap-space-md">
+<div class="flex flex-col gap-space-sm">
+<div class="w-12 h-0.5 bg-primary"></div>
+<h2 class="font-headline-lg text-headline-lg uppercase text-text-primary leading-tight">
+              Atermal va Maxfiy Tonirovka
+            </h2>
+<p class="font-body-md text-body-md text-text-muted">
+              AQShning litsenziyalangan premium termo-plyonkalari. Salonni jazirama quyosh qizishidan, 99% ultrabinafsha va 95% infraqizil nurlardan himoya qilib, konditsioner yuklamasini kamaytiradi va to'liq maxfiylik bag'ishlaydi.
+            </p>
+<!-- Technical Specification Pills -->
+<div class="grid grid-cols-2 gap-space-xs pt-space-xs font-label-mono-stat text-label-mono-stat text-on-surface-variant">
+<div class="bg-surface-container-low p-space-xs flex items-center gap-1">
+<span class="text-primary">▸</span> Keramik atermal zarrachalar
+              </div>
+<div class="bg-surface-container-low p-space-xs flex items-center gap-1">
+<span class="text-primary">▸</span> Optik buzilishsiz tiniqlik
+              </div>
+<div class="bg-surface-container-low p-space-xs flex items-center gap-1">
+<span class="text-primary">▸</span> 95% issiqlik qaytarish (IR cut)
+              </div>
+<div class="bg-surface-container-low p-space-xs flex items-center gap-1">
+<span class="text-primary">▸</span> Davlat standartlariga moslik
+              </div>
+</div>
+</div>
+<div class="pt-space-md flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-space-sm">
+<div class="flex flex-col">
+<span class="font-label-mono-eyebrow text-label-mono-eyebrow text-text-muted uppercase">ISSIQLIK TO'SIG'I</span>
+<span class="font-headline-sm text-headline-sm text-primary">IRR &gt; 92%</span>
+</div>
+<button class="px-space-md py-space-sm bg-primary-container text-text-inverse font-interactive-cta text-interactive-cta tracking-wider uppercase transition-all duration-300 hover:bg-primary-fixed hover:-translate-y-0.5 hover:shadow-[0_0_20px_rgba(33,211,107,0.35)] flex items-center justify-center gap-space-xs" onclick="openBookingModal('Atermal va Maxfiy Tonirovka')" type="button">
+<span>Ushbu xizmatga yozilish</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Service 06: Antigraviy Bron Plyonka (PPF) -->
+<article class="service-card group bg-surface-container flex flex-col justify-between transition-all duration-500 hover:-translate-y-1 hover:shadow-[0_12px_40px_rgba(0,0,0,0.6)]" data-category="ppf">
+<div class="relative w-full h-72 overflow-hidden bg-surface-container-high">
+<img class="w-full h-full object-cover transition-transform duration-700 brightness-[0.70] group-hover:scale-105 group-hover:brightness-95" data-alt="Close up installer applying paint protection film PPF on a sculpted supercar fender with yellow squeegee slip solution neon green diagnostic lighting reflection and flawless glossy texture" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAxMjWzwQAuH6visv58thDoOShaJRSLgCJkySarW5M2hvsHUm2Xiufp9Av5yHU6Eb4oHJUdekGIv29MnbdYOLw_Qlat-90ExxpUeEKZFPYbaSMZia1rI-WDse4WYiBDH11jF12RB-WB0H1IZ0JHOPkecGIXm11LOOYlDCMr65EaeMx41QCRcSmwoPHHbB6qyjdNDnX8XeIrKRV4NuBO-CYDmOA04Zhl6jWtqyvQC2c"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container via-surface-container/20 to-transparent"></div>
+<div class="absolute top-4 left-4 flex items-center gap-2">
+<span class="px-space-sm py-1 bg-surface-container-lowest/90 backdrop-blur-md font-label-mono-eyebrow text-label-mono-eyebrow text-primary">06 / ARMOR PPF</span>
+<span class="px-space-sm py-1 bg-primary/20 backdrop-blur-md font-label-mono-stat text-label-mono-stat text-primary font-bold">STEK DYNOSHIELD TPU</span>
+</div>
+<div class="absolute bottom-4 right-4 bg-surface-container-lowest/90 px-space-sm py-1 font-label-mono-stat text-label-mono-stat text-text-primary">
+            QALINLIK: 215 MIKRON
+          </div>
+</div>
+<div class="p-space-lg flex flex-col flex-1 justify-between gap-space-md">
+<div class="flex flex-col gap-space-sm">
+<div class="w-12 h-0.5 bg-primary"></div>
+<h2 class="font-headline-lg text-headline-lg uppercase text-text-primary leading-tight">
+              Antigraviy Bron Plyonka
+            </h2>
+<p class="font-body-md text-body-md text-text-muted">
+              SunTek va Stek brendlarining eng yuqori toifadagi termoplastik poliuretan (TPU) plyonkalari. Issiq suv yoki quyosh nuri ostida tirnalishlarni o‘z-o‘zini qayta tiklash (Self-Healing) qobiliyati va tosh zarbalaridan 10 yillik rasmiy kafolat.
+            </p>
+<!-- Technical Specification Pills -->
+<div class="grid grid-cols-2 gap-space-xs pt-space-xs font-label-mono-stat text-label-mono-stat text-on-surface-variant">
+<div class="bg-surface-container-low p-space-xs flex items-center gap-1">
+<span class="text-primary">▸</span> Self-Healing gidrofob Top Coat
+              </div>
+<div class="bg-surface-container-low p-space-xs flex items-center gap-1">
+<span class="text-primary">▸</span> Sariqlanmaslikka 10 yil kafolat
+              </div>
+<div class="bg-surface-container-low p-space-xs flex items-center gap-1">
+<span class="text-primary">▸</span> Kompyuter andazali plotter kesimi
+              </div>
+<div class="bg-surface-container-low p-space-xs flex items-center gap-1">
+<span class="text-primary">▸</span> Tosh va shag'alga mutlaq qalqon
+              </div>
+</div>
+</div>
+<div class="pt-space-md flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-space-sm">
+<div class="flex flex-col">
+<span class="font-label-mono-eyebrow text-label-mono-eyebrow text-text-muted uppercase">RASMIY KAFOLAT</span>
+<span class="font-headline-sm text-headline-sm text-primary">10 YIL KAFOLAT</span>
+</div>
+<button class="px-space-md py-space-sm bg-primary-container text-text-inverse font-interactive-cta text-interactive-cta tracking-wider uppercase transition-all duration-300 hover:bg-primary-fixed hover:-translate-y-0.5 hover:shadow-[0_0_20px_rgba(33,211,107,0.35)] flex items-center justify-center gap-space-xs" onclick="openBookingModal('Antigraviy Bron Plyonka')" type="button">
+<span>Ushbu xizmatga yozilish</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</button>
+</div>
+</div>
+</article>
+</div>
+</section>
+<!-- Process Steps: Bizning Ish Ketma-ketligimiz -->
+<section class="w-full bg-surface-container-lowest px-margin md:px-margin-desktop py-24 relative overflow-hidden">
+<div class="flex flex-col gap-space-md mb-16">
+<div class="flex items-center gap-space-sm">
+<span class="w-8 h-[2px] bg-primary"></span>
+<span class="font-label-mono-eyebrow text-label-mono-eyebrow text-primary uppercase tracking-[0.25em]">OPERATIONAL PROTOCOL</span>
+</div>
+<h2 class="font-headline-xl text-headline-xl uppercase text-text-primary tracking-tight">
+        BIZNING ISH <span class="text-primary">KETMA-KETLIGIMIZ</span>
+</h2>
+<p class="font-body-lg text-body-lg text-text-muted max-w-2xl">
+        Har bir bosqich ISO va xalqaro detailing assotsiatsiyasi (IDA) qat'iy reglamentlari asosida, mutaxassislar nazorati ostida amalga oshiriladi.
+      </p>
+</div>
+<!-- 5-Step Process Timeline Cards -->
+<div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-5 gap-space-sm">
+<!-- Step 01 -->
+<div class="relative bg-surface-container p-space-md flex flex-col justify-between min-h-[260px] group hover:bg-surface-container-high transition-colors">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-headline-lg text-headline-lg text-primary">01</span>
+<span class="material-symbols-outlined text-text-muted group-hover:text-primary transition-colors text-[24px]">troubleshoot</span>
+</div>
+<div class="w-8 h-0.5 bg-primary"></div>
+<h3 class="font-headline-sm text-headline-sm uppercase text-text-primary">Diagnostika va Yuvish</h3>
+<p class="font-body-sm text-body-sm text-text-muted">
+            3 fazali kontaktsiz deteyling yuvish. Bo'yoq qalinligini mikrometr bilan o'lchash va nuqsonlar xaritasi.
+          </p>
+</div>
+<div class="mt-4 pt-2 border-t-0 bg-surface-container-low px-2 py-1 flex items-center justify-between">
+<span class="font-label-mono-stat text-label-mono-stat text-primary">BOSQICH 1</span>
+<span class="font-label-mono-stat text-label-mono-stat text-text-muted">3-FAZA DETOX</span>
+</div>
+</div>
+<!-- Step 02 -->
+<div class="relative bg-surface-container p-space-md flex flex-col justify-between min-h-[260px] group hover:bg-surface-container-high transition-colors">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-headline-lg text-headline-lg text-primary">02</span>
+<span class="material-symbols-outlined text-text-muted group-hover:text-primary transition-colors text-[24px]">cleaning_services</span>
+</div>
+<div class="w-8 h-0.5 bg-primary"></div>
+<h3 class="font-headline-sm text-headline-sm uppercase text-text-primary">Gil va Yog'sizlantirish</h3>
+<p class="font-body-sm text-body-sm text-text-muted">
+            Sintetik gil (Clay Bar) bilan smola, bitum va metall kukunlaridan tozalash, spirtli izopropil bilan artish.
+          </p>
+</div>
+<div class="mt-4 pt-2 border-t-0 bg-surface-container-low px-2 py-1 flex items-center justify-between">
+<span class="font-label-mono-stat text-label-mono-stat text-primary">BOSQICH 2</span>
+<span class="font-label-mono-stat text-label-mono-stat text-text-muted">DECONTAMINATION</span>
+</div>
+</div>
+<!-- Step 03 -->
+<div class="relative bg-surface-container p-space-md flex flex-col justify-between min-h-[260px] group hover:bg-surface-container-high transition-colors">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-headline-lg text-headline-lg text-primary">03</span>
+<span class="material-symbols-outlined text-text-muted group-hover:text-primary transition-colors text-[24px]">construction</span>
+</div>
+<div class="w-8 h-0.5 bg-primary"></div>
+<h3 class="font-headline-sm text-headline-sm uppercase text-text-primary">Jarayonni Bajarish</h3>
+<p class="font-body-sm text-body-sm text-text-muted">
+            Tanlangan xizmat: Polirovka, Keramika, Ximchistka yoki PPF o'rnatish changsiz toza boks ichida bajariladi.
+          </p>
+</div>
+<div class="mt-4 pt-2 border-t-0 bg-surface-container-low px-2 py-1 flex items-center justify-between">
+<span class="font-label-mono-stat text-label-mono-stat text-primary">BOSQICH 3</span>
+<span class="font-label-mono-stat text-label-mono-stat text-text-muted">CLEAN BOX WORK</span>
+</div>
+</div>
+<!-- Step 04 -->
+<div class="relative bg-surface-container p-space-md flex flex-col justify-between min-h-[260px] group hover:bg-surface-container-high transition-colors">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-headline-lg text-headline-lg text-primary">04</span>
+<span class="material-symbols-outlined text-text-muted group-hover:text-primary transition-colors text-[24px]">wb_iridescent</span>
+</div>
+<div class="w-8 h-0.5 bg-primary"></div>
+<h3 class="font-headline-sm text-headline-sm uppercase text-text-primary">IQ Nazorat &amp; Qotirish</h3>
+<p class="font-body-sm text-body-sm text-text-muted">
+            Infraqizil lampalar ostida qoplamalarni polimerizatsiya qilish, 5000K spektrli inspeksiya chiroqlarida tekshirish.
+          </p>
+</div>
+<div class="mt-4 pt-2 border-t-0 bg-surface-container-low px-2 py-1 flex items-center justify-between">
+<span class="font-label-mono-stat text-label-mono-stat text-primary">BOSQICH 4</span>
+<span class="font-label-mono-stat text-label-mono-stat text-text-muted">INFRARED CONTROL</span>
+</div>
+</div>
+<!-- Step 05 -->
+<div class="relative bg-surface-container p-space-md flex flex-col justify-between min-h-[260px] group hover:bg-surface-container-high transition-colors">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-headline-lg text-headline-lg text-primary">05</span>
+<span class="material-symbols-outlined text-text-muted group-hover:text-primary transition-colors text-[24px]">key</span>
+</div>
+<div class="w-8 h-0.5 bg-primary"></div>
+<h3 class="font-headline-sm text-headline-sm uppercase text-text-primary">Mijozga Topshirish</h3>
+<p class="font-body-sm text-body-sm text-text-muted">
+            Elektron kafolat pasportini taqdim etish, keyingi parvarish bo'yicha reglament va avtomobilni tantanali topshirish.
+          </p>
+</div>
+<div class="mt-4 pt-2 border-t-0 bg-surface-container-low px-2 py-1 flex items-center justify-between">
+<span class="font-label-mono-stat text-label-mono-stat text-primary">BOSQICH 5</span>
+<span class="font-label-mono-stat text-label-mono-stat text-text-muted">FINAL DELIVERY</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Interactive Equipment Tech Spec Section -->
+<section class="w-full px-margin md:px-margin-desktop py-20">
+<div class="bg-surface-container p-space-lg md:p-12 relative overflow-hidden">
+<div class="absolute -right-16 -bottom-16 w-80 h-80 rounded-full bg-primary/5 blur-3xl pointer-events-none"></div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-center">
+<div class="lg:col-span-5 flex flex-col gap-space-sm">
+<span class="font-label-mono-eyebrow text-label-mono-eyebrow text-primary uppercase">LABORATORIYA DARAJASIDAGI STANDART</span>
+<h2 class="font-headline-lg text-headline-lg uppercase text-text-primary">
+            MUTLAQ ANIQ USKUNALAR VA SIFAT SERTIFIKATLARI
+          </h2>
+<p class="font-body-md text-body-md text-text-muted">
+            Bizning detailing markazimiz xalqaro ishlab chiqaruvchilar tomonidan rasmiy sertifikatlangan. Har bir jarayon bo'yoq qalinligini mikrometr bilan o'lchash va maxsus harorat nazorati ostida bajariladi.
+          </p>
+<div class="pt-space-sm flex items-center gap-space-md">
+<div class="flex items-center gap-2">
+<span class="w-3 h-3 bg-primary rounded-full animate-ping"></span>
+<span class="font-label-mono-stat text-label-mono-stat text-text-primary">RUPES OFFICIAL CENTER</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="w-3 h-3 bg-primary rounded-full"></span>
+<span class="font-label-mono-stat text-label-mono-stat text-text-primary">STEK PPF ACCREDITED</span>
+</div>
+</div>
+</div>
+<div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-space-md">
+<div class="bg-surface-container-high p-space-md flex flex-col gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[32px]">flare</span>
+<span class="font-headline-sm text-headline-sm uppercase text-text-primary">SCANGRIP LIGHTING</span>
+<p class="font-body-sm text-body-sm text-text-muted">Daniyada ishlab chiqarilgan maxsus 96+ CRI spektrli quyosh simulyatorlari bilan mikrogologrammalarni 100% ko'rish.</p>
+</div>
+<div class="bg-surface-container-high p-space-md flex flex-col gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[32px]">heat_pump</span>
+<span class="font-headline-sm text-headline-sm uppercase text-text-primary">INFRARED DRYERS</span>
+<p class="font-body-sm text-body-sm text-text-muted">Qisqa to'lqinli IQ-lampalar qoplamani molekulyar darajada lakka qorishtirib, chidamliligini 2 karra oshiradi.</p>
+</div>
+<div class="bg-surface-container-high p-space-md flex flex-col gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[32px]">water_drop</span>
+<span class="font-headline-sm text-headline-sm uppercase text-text-primary">REVERSE OSMOSIS</span>
+<p class="font-body-sm text-body-sm text-text-muted">Suv tozalash filtrlari barcha minerallarni 0 TDS gacha tozalaydi, bu esa bo'yoqda dog' qolishini butunlay oldini oladi.</p>
+</div>
+<div class="bg-surface-container-high p-space-md flex flex-col gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[32px]">straighten</span>
+<span class="font-headline-sm text-headline-sm uppercase text-text-primary">DEFECOSKOP METR</span>
+<p class="font-body-sm text-body-sm text-text-muted">Bo'yoq qalinligini 1 mikrongacha aniqlikda o'lchaydigan DeFelsko PosiTector sensori xavfsiz polirovkani kafolatlaydi.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Interactive Booking Modal (Default Hidden) -->
+<div class="fixed inset-0 z-50 flex items-center justify-center bg-black/80 backdrop-blur-md opacity-0 pointer-events-none transition-opacity duration-300 px-margin" id="bookingModal">
+<div class="bg-surface-container-high w-full max-w-lg p-space-lg md:p-space-xl flex flex-col gap-space-md shadow-2xl relative">
+<button class="absolute top-4 right-4 text-text-muted hover:text-text-primary transition-colors" onclick="closeBookingModal()" type="button">
+<span class="material-symbols-outlined text-[24px]">close</span>
+</button>
+<div class="flex flex-col gap-1">
+<div class="flex items-center gap-space-xs">
+<span class="w-4 h-0.5 bg-primary"></span>
+<span class="font-label-mono-eyebrow text-label-mono-eyebrow text-primary uppercase">RESERVATION DESK</span>
+</div>
+<h3 class="font-headline-lg text-headline-lg uppercase text-text-primary">XIZMATGA YOZILISH</h3>
+<p class="font-body-sm text-body-sm text-text-muted" id="modalServiceSubtitle">Tanlangan xizmat bo'yicha mutaxassis qabuli.</p>
+</div>
+<form class="flex flex-col gap-space-sm pt-2" id="bookingForm" onsubmit="handleBookingSubmit(event)">
+<input id="selectedServiceInput" name="service" type="hidden" value=""/>
+<div class="flex flex-col gap-1">
+<label class="font-label-mono-stat text-label-mono-stat text-text-muted uppercase">Tanlangan Xizmat</label>
+<input class="w-full bg-surface-container-lowest px-space-md py-space-sm text-primary font-headline-sm text-headline-sm focus:outline-none cursor-not-allowed" id="serviceNameDisplay" readonly="" type="text"/>
+</div>
+<div class="flex flex-col gap-1">
+<label class="font-label-mono-stat text-label-mono-stat text-text-muted uppercase">Ism va Familiyangiz</label>
+<input class="w-full bg-surface-container-lowest px-space-md py-space-sm text-text-primary placeholder:text-text-muted focus:outline-none focus:ring-1 focus:ring-primary text-body-md font-body-md" placeholder="Masalan: Sardor Aliyev" required="" type="text"/>
+</div>
+<div class="flex flex-col gap-1">
+<label class="font-label-mono-stat text-label-mono-stat text-text-muted uppercase">Telefon Raqamingiz</label>
+<input class="w-full bg-surface-container-lowest px-space-md py-space-sm text-text-primary placeholder:text-text-muted focus:outline-none focus:ring-1 focus:ring-primary text-body-md font-body-md" placeholder="+998 90 123 45 67" required="" type="tel"/>
+</div>
+<div class="grid grid-cols-2 gap-space-xs">
+<div class="flex flex-col gap-1">
+<label class="font-label-mono-stat text-label-mono-stat text-text-muted uppercase">Avtomobil Modeli</label>
+<input class="w-full bg-surface-container-lowest px-space-md py-space-sm text-text-primary placeholder:text-text-muted focus:outline-none focus:ring-1 focus:ring-primary text-body-md font-body-md" placeholder="BMW M5, Malibu 2..." required="" type="text"/>
+</div>
+<div class="flex flex-col gap-1">
+<label class="font-label-mono-stat text-label-mono-stat text-text-muted uppercase">Qulay Sana</label>
+<input class="w-full bg-surface-container-lowest px-space-md py-space-sm text-text-primary placeholder:text-text-muted focus:outline-none focus:ring-1 focus:ring-primary text-body-md font-body-md" required="" type="date"/>
+</div>
+</div>
+<div class="pt-space-md flex flex-col gap-space-xs">
+<button class="w-full h-[51px] bg-primary-container text-text-inverse font-interactive-cta text-interactive-cta uppercase tracking-wider transition-all duration-300 hover:bg-primary-fixed hover:shadow-[0_0_25px_rgba(33,211,107,0.4)] flex items-center justify-center gap-space-xs" type="submit">
+<span>BAND QILISHNI TASDIQLASH</span>
+<span class="material-symbols-outlined text-[18px]">done</span>
+</button>
+<span class="font-label-mono-stat text-label-mono-stat text-center text-text-muted">Operatorimiz 15 daqiqada siz bilan bog'lanadi</span>
+</div>
+</form>
+</div>
+</div>
+<!-- Notification Banner (Dynamic for booking completion) -->
+<div class="fixed bottom-6 right-6 z-50 bg-primary text-text-inverse px-space-lg py-space-md font-headline-sm text-headline-sm uppercase tracking-wider shadow-2xl translate-y-32 transition-transform duration-300 flex items-center gap-space-sm pointer-events-none" id="toastNotification">
+<span class="material-symbols-outlined text-[24px]">verified</span>
+<span id="toastMessage">QABUL RO'YXATGA OLINDI!</span>
+</div>
+</div>
+<script>
+  // Category Filtering Logic
+  const filterButtons = document.querySelectorAll('.filter-btn');
+  const serviceCards = document.querySelectorAll('.service-card');
+
+  filterButtons.forEach(btn => {
+    btn.addEventListener('click', () => {
+      filterButtons.forEach(b => {
+        b.classList.remove('active-filter', 'bg-primary', 'text-text-inverse');
+        b.classList.add('bg-surface-container', 'text-on-surface-variant');
+      });
+
+      btn.classList.add('active-filter', 'bg-primary', 'text-text-inverse');
+      btn.classList.remove('bg-surface-container', 'text-on-surface-variant');
+
+      const filterValue = btn.getAttribute('data-filter');
+
+      serviceCards.forEach(card => {
+        const cardCategory = card.getAttribute('data-category');
+        if (filterValue === 'all' || cardCategory === filterValue) {
+          card.style.display = 'flex';
+          setTimeout(() => {
+            card.style.opacity = '1';
+            card.style.transform = 'translateY(0)';
+          }, 10);
+        } else {
+          card.style.opacity = '0';
+          card.style.transform = 'translateY(10px)';
+          setTimeout(() => {
+            card.style.display = 'none';
+          }, 200);
+        }
+      });
+    });
+  });
+
+  // Modal Triggers
+  function openBookingModal(serviceName) {
+    const modal = document.getElementById('bookingModal');
+    const serviceInput = document.getElementById('selectedServiceInput');
+    const displayInput = document.getElementById('serviceNameDisplay');
+    const subtitle = document.getElementById('modalServiceSubtitle');
+
+    if (modal && serviceInput && displayInput) {
+      serviceInput.value = serviceName;
+      displayInput.value = serviceName.toUpperCase();
+      subtitle.innerText = serviceName + " uchun bosh mutaxassis vaqti band qilinmoqda.";
+      modal.classList.remove('opacity-0', 'pointer-events-none');
+      modal.classList.add('opacity-100', 'pointer-events-auto');
+    }
+  }
+
+  function closeBookingModal() {
+    const modal = document.getElementById('bookingModal');
+    if (modal) {
+      modal.classList.remove('opacity-100', 'pointer-events-auto');
+      modal.classList.add('opacity-0', 'pointer-events-none');
+    }
+  }
+
+  // Close modal when clicking outside form card
+  const modalContainer = document.getElementById('bookingModal');
+  if (modalContainer) {
+    modalContainer.addEventListener('click', (e) => {
+      if (e.target === modalContainer) {
+        closeBookingModal();
+      }
+    });
+  }
+
+  // Booking Form Submission Simulation
+  function handleBookingSubmit(event) {
+    event.preventDefault();
+    const serviceInput = document.getElementById('selectedServiceInput');
+    const chosen = serviceInput ? serviceInput.value : 'Xizmat';
+
+    closeBookingModal();
+    
+    // Show Toast
+    const toast = document.getElementById('toastNotification');
+    const toastMsg = document.getElementById('toastMessage');
+    if (toast && toastMsg) {
+      toastMsg.innerText = "YOZILINDI: " + chosen.toUpperCase();
+      toast.classList.remove('translate-y-32');
+      toast.classList.add('translate-y-0');
+
+      setTimeout(() => {
+        toast.classList.remove('translate-y-0');
+        toast.classList.add('translate-y-32');
+      }, 4000);
+    }
+
+    event.target.reset();
+  }
+</script></main><footer class="w-full bg-surface-container-lowest"><div class="w-full px-margin md:px-margin-desktop py-space-xl grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-lg"><div class="flex flex-col gap-space-md"><div class="flex items-center gap-space-sm"><img alt="Pride Detailing Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-embedded-images/8301777416972239403"/><span class="font-headline-sm text-headline-sm uppercase tracking-wider text-text-primary">PRIDE DETAILING</span></div><p class="font-body-md text-body-md text-text-muted">Superkar standartidagi professional parvarishlash, keramik himoya, PPF plyonkalar va premium interyer restavratsiyasi markazi.</p><div class="flex items-center gap-space-xs"><div class="w-2 h-2 rounded-full bg-primary animate-pulse"></div><span class="font-label-mono-stat text-label-mono-stat text-primary uppercase">OPERATIONAL STATUS: ACTIVE</span></div></div><div class="flex flex-col gap-space-sm"><span class="font-headline-sm text-headline-sm uppercase text-text-primary">Navigatsiya</span><div class="flex flex-col gap-space-xs"><a class="font-body-md text-body-md text-text-muted hover:text-primary transition-colors" href="#">Keramika va Polirovka</a><a class="font-body-md text-body-md text-text-muted hover:text-primary transition-colors" href="#">Antishag’al PPF Plyonka</a><a class="font-body-md text-body-md text-text-muted hover:text-primary transition-colors" href="#">Deteyling Kimyoviy Tozalash</a><a class="font-body-md text-body-md text-text-muted hover:text-primary transition-colors" href="#">Shovqin Izolyatsiyasi</a><a class="font-body-md text-body-md text-text-muted hover:text-primary transition-colors" href="#">Paketlar &amp; Kafolat</a></div></div><div class="flex flex-col gap-space-sm"><span class="font-headline-sm text-headline-sm uppercase text-text-primary">Ish Vaqti &amp; Manzil</span><div class="flex flex-col gap-space-xs font-body-md text-body-md text-text-muted"><div class="flex items-start gap-space-xs"><span class="material-symbols-outlined text-primary text-[18px]">schedule</span><span>24/7 Qabul va Qo'riqlash Xizmati</span></div><div class="flex items-start gap-space-xs"><span class="material-symbols-outlined text-primary text-[18px]">location_on</span><span>Toshkent sh., Yunusobod tumani, Amir Temur shoh ko'chasi 142-uy</span></div><div class="flex items-start gap-space-xs"><span class="material-symbols-outlined text-primary text-[18px]">phone_in_talk</span><span>+998 90 045 88 33</span></div></div></div><div class="flex flex-col gap-space-md"><span class="font-headline-sm text-headline-sm uppercase text-text-primary">Bog'lanish</span><p class="font-body-sm text-body-sm text-text-muted">Eng so'nggi natijalar va cheklangan muddatli aksiyalarni bizning rasmiy kanallarimizda kuzating.</p><div class="flex gap-space-sm"><a class="px-space-md py-space-sm bg-surface-container text-text-primary hover:text-text-inverse hover:bg-primary transition-all flex items-center gap-space-xs font-label-mono-stat text-label-mono-stat uppercase" href="https://t.me" rel="noopener" target="_blank"><span class="material-symbols-outlined text-[16px]">send</span>Telegram</a><a class="px-space-md py-space-sm bg-surface-container text-text-primary hover:text-text-inverse hover:bg-primary transition-all flex items-center gap-space-xs font-label-mono-stat text-label-mono-stat uppercase" href="https://instagram.com" rel="noopener" target="_blank"><span class="material-symbols-outlined text-[16px]">photo_camera</span>Instagram</a></div></div></div><div class="w-full px-margin md:px-margin-desktop py-space-md bg-surface-dim flex flex-col sm:flex-row items-center justify-between gap-space-sm"><span class="font-body-sm text-body-sm text-text-muted">© 2024 PRIDE DETAILING RRH. Barcha huquqlar himoyalangan.</span><span class="font-label-mono-eyebrow text-label-mono-eyebrow text-text-muted uppercase tracking-widest">ENGINEERED FOR SUPREME FINISH</span></div></footer></body></html>

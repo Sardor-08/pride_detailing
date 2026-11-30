@@ -1,0 +1,6 @@
+{
+  "name": "Pride Detailing RRH — Professional Detailing Xizmatlari",
+  "description": "Superkar standartidagi professional parvarishlash, keramik himoya, PPF plyonkalar va premium interyer restavratsiyasi markazi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
